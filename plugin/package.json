@@ -1,0 +1,47 @@
+{
+  "name": "dsh-palettes",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness için gökyüzü ve doku paletleri: 36 renk teması (Ayarlar → Genel → Palet).",
+  "type": "module",
+  "license": "MIT",
+  "author": "Arif Kemal",
+  "homepage": "https://github.com/ArifKemal/dsh-palettes",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArifKemal/dsh-palettes.git",
+    "directory": "plugin"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "theme",
+    "palette",
+    "gradient",
+    "sky",
+    "econometrics"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "docs",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  }
+}
