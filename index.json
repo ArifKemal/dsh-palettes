@@ -31,12 +31,11 @@
         "en": "36 selectable color themes for DeepSeek Harness Web: 6 base, 10 sky-gradient and 20 textured palettes, applied as DSH theme tokens.",
         "tr": "DeepSeek Harness Web için 36 seçilebilir renk teması: 6 temel, 10 gökyüzü ve 20 dokulu palet; DSH tema token'ları olarak uygulanır."
       },
-      "icon": "plugin/icon.svg",
+      "icon": "icon.svg",
       "author": "Arif Kemal",
       "homepage": "https://github.com/ArifKemal/dsh-palettes",
       "repository": {
-        "url": "https://github.com/ArifKemal/dsh-palettes",
-        "directory": "plugin"
+        "url": "https://github.com/ArifKemal/dsh-palettes"
       },
       "metadata": {
         "category": "appearance",
@@ -60,6 +59,18 @@
             "url": "https://github.com/ArifKemal/dsh-palettes",
             "commit": "2ea381765badc48533d705d3f26eb9b3a2afb320",
             "path": "plugin"
+          },
+          "engines": {
+            "dsh": "*"
+          }
+        },
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1796210618,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ArifKemal/dsh-palettes",
+            "commit": "a9f921d5c210f557dd3a87c0727b188608574720"
           },
           "engines": {
             "dsh": "*"
