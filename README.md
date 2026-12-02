@@ -69,4 +69,4 @@ The preview grid in `docs/palettes-preview.png` shows the light and dark token s
 
 MIT. Palette color data originates from public X posts by [@ercankeskinx](https://x.com/ercankeskinx/status/2127653673090359747) and [@heydamir](https://x.com/heydamir/status/2127852614994075657); the code and token derivation are original.
 
-This project authorizes [DSH Plugin](https://dsh-plugin.org/) to list this repository and display its plugin information.
+This project authorizes DSH Plugin (https://dsh-plugin.org/) to list this repository and display its plugin information.
