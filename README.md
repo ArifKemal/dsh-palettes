@@ -39,6 +39,14 @@ The repository root is the plugin bundle (`package.json` with `dsh.bundle.patch`
 
 Link the folder as a local bundle in your DSH profile, rebuild/reload, and open Settings → General. There is no build step: `client.js` is a single ES module loaded by the client module loader.
 
+Run the palette test suite (stub DSH context, 36 palettes, token audit):
+
+```
+npm test
+```
+
+The preview grid in `docs/palettes-preview.png` shows the light and dark token sets for all 20 texture palettes.
+
 ## Compatibility and permissions
 
 - DSH Web UI. No host-side effects: `apply()` in `index.js` is empty; all work happens in the browser.
@@ -53,6 +61,8 @@ Link the folder as a local bundle in your DSH profile, rebuild/reload, and open 
 | `index.js` | Host half (empty) |
 | `cordis.patch.yml` | Bundle registration |
 | `docs/DETAIL.md` | Palette list, derivation and verification notes |
+| `docs/palettes-preview.png` | Light/dark preview of the 20 texture palettes |
+| `test/plugin-test.mjs` | Stub-context test: 36 palettes, tokens, picker behavior |
 | `index.json` | DSH plugin market index (format 1) |
 
 ## License

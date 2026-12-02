@@ -17,8 +17,12 @@
     "palette",
     "gradient",
     "sky",
-    "econometrics"
+    "texture",
+    "ui"
   ],
+  "scripts": {
+    "test": "node test/plugin-test.mjs"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",

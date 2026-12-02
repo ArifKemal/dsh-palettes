@@ -128,11 +128,11 @@ Stub testte ölçülen aralıklar: gövde metni 10.6–18.6:1, ikincil metin
 
 ## Doğrulama
 
-Sahte DSH bağlamıyla birim testi (`node textures/plugin-test.mjs`): 36 düğme
-(6 temel + 10 gökyüzü + 20 doku), "Varsayılan" için token yazılmaması, her
-dokunun 10 token'ı geçerli hex çifti üretmesi, localStorage kalıcılığı geçti.
-Önizleme: `C:\Users\Arif Kemal\Projects\denemeler\textures\preview-doku.png`;
-stops/orijinal karşılaştırması: `textures\verify.png`.
+Sahte DSH bağlamıyla birim testi (`npm test` veya `node test/plugin-test.mjs`):
+36 düğme (6 temel + 10 gökyüzü + 20 doku), "Varsayılan" için token yazılmaması,
+her dokunun 10 token'ı geçerli hex çifti üretmesi, localStorage kalıcılığı geçti.
+Önizleme: `docs/palettes-preview.png` (20 doku paletinin açık ve koyu tema
+karşılıkları).
 
 ## Kaldırma
 
