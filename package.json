@@ -1,15 +1,14 @@
 {
   "name": "dsh-palettes",
-  "version": "1.0.0",
-  "description": "DeepSeek Harness için gökyüzü ve doku paletleri: 36 renk teması (Ayarlar → Genel → Palet).",
+  "version": "1.1.0",
+  "description": "DeepSeek Harness Web için 36 seçilebilir renk teması: 6 temel, 10 gökyüzü ve 20 dokulu gradyan paleti.",
   "type": "module",
   "license": "MIT",
   "author": "Arif Kemal",
   "homepage": "https://github.com/ArifKemal/dsh-palettes",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ArifKemal/dsh-palettes.git",
-    "directory": "plugin"
+    "url": "git+https://github.com/ArifKemal/dsh-palettes.git"
   },
   "keywords": [
     "dsh",
